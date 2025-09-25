@@ -1,0 +1,5 @@
+fastapi[standard]>=0.113.0,<0.114.0
+pydantic>=2.7.0,<3.0.0
+sqlmodel>=0.0.16
+pymysql>=1.1.1
+cryptography>=3.4.7,<42
